@@ -1,0 +1,58 @@
+{
+  "id": "earth_surface",
+  "solarSystem": "sol",
+  "parent": "",
+  "index": 0,
+  "width": 1024,
+  "height": 1024,
+  "generator": {
+    "type": "base:noise_biome_v1",
+    "scale": 0.02,
+    "octaves": 4,
+    "persistence": 0.5
+  },
+
+  "voidBiome": {
+    "groundPalette": [
+      { "tile": "base:grass", "weight": 8 },
+      { "tile": "base:dirt", "weight": 1 }
+    ],
+    "objectPalette": [
+      { "placeable": "base:tree2", "weight": 4 },
+      { "placeable": "base:tree3", "weight": 2 },
+      { "placeable": "base:fruit_tree", "weight": 1 },
+      { "placeable": "base:petals", "weight": 1 }
+    ],
+    "objectChance": 0.01
+  },
+
+
+  "biomes": [
+    {
+      "id": "grass",
+      "threshold": 0.53,
+      "groundPalette": [
+        { "tile": "base:grass", "weight": 1 }
+      ],
+      "objectPalette": [
+        { "placeable": "base:fruit_tree", "weight": 1 }
+      ],
+      "objectChance": 0.005
+    },
+    {
+      "id": "dirt",
+      "threshold": 0.54,
+      "groundPalette": [
+        { "tile": "base:dirt", "weight": 3 }
+      ]
+    },
+    {
+      "id": "mountains",
+      "threshold": 1.0,
+      "groundPalette": [
+        { "tile": "base:andesite", "weight": 3 },
+        { "tile": "base:amethyst_block", "weight": 1 }
+      ]
+    }
+  ]
+}

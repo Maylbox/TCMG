@@ -1,0 +1,41 @@
+{
+  "id": "sol_map",
+  "solarSystem": "sol",
+  "parent": "",
+  "index": 0,
+  "generator": { "type": "base:space_bg_v1" },
+  "start": {
+    "selectedBody": "earth",
+    "follow": true,
+    "zoom": 2.0
+  },
+  "background": {
+    "groundPalette": [
+      { "tile": "base:space_black", "weight": 1297 },
+      { "tile": "base:space_star_a", "weight": 13 },
+      { "tile": "base:space_star_b", "weight": 13 },
+      { "tile": "base:space_star_c", "weight": 13 },
+      { "tile": "base:space_star_d", "weight": 13 }
+    ]
+  },
+
+  "bodies": [
+    {
+      "id": "sun",
+      "framesDir": "textures/base/sprite/sun/sol2/",
+      "fps": 6,
+      "scale": 2.5,
+      "anchor": { "type": "map_center", "offsetPx": [0, 0] }
+    },
+    {
+      "id": "earth",
+      "framesDir": "textures/base/sprite/planet/earth/",
+      "uiIcon": "base:planet/earth/211681637-0",
+      "uiIconSize": [64, 64],
+      "fps": 5,
+      "scale": 1000.2,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 112720, "periodSeconds": 999999999.0, "phaseDeg": 0 },
+      "onClick": { "openLocation": "earth_surface", "seedSalt": 1001 }
+    }
+  ]
+}

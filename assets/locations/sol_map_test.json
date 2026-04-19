@@ -1,0 +1,240 @@
+{
+  "id": "sol_map_blackhole_v2",
+  "solarSystem": "sol",
+  "parent": "",
+  "index": 0,
+
+  "size": 2048,
+
+  "generator": {
+    "type": "base:space_bg_v1"
+  },
+
+  "background": {
+    "groundPalette": [
+      { "tile": "base:space_black", "weight": 1600 },
+      { "tile": "base:space_star_a", "weight": 9 },
+      { "tile": "base:space_star_b", "weight": 9 },
+      { "tile": "base:space_star_c", "weight": 9 },
+      { "tile": "base:space_star_d", "weight": 9 }
+    ]
+  },
+
+  "bodies": [
+    {
+      "id": "bh_anchor",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "fps": 0,
+      "anchor": { "type": "map_center", "offsetPx": [0, 0] }
+    },
+    {
+      "id": "black_hole",
+      "framesDir": "textures/base/sprite/planet/venus/",
+      "fps": 1,
+      "scale": 1.75,
+      "spriteTiltDeg": -10.0,
+      "orbit": { "parent": "bh_anchor", "radiusPx": 0, "periodSeconds": 9999.0, "phaseDeg": 0 },
+
+      "decorations": [
+        {
+          "order": -50,
+          "wrap": true,
+          "behindAlpha": 0.12,
+          "frontAlpha": 0.18,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 1400,
+            "radiusPx": 210,
+            "widthPx": 180,
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+            "scaleMin": 0.03,
+            "scaleMax": 0.08,
+            "spinDegPerSecMin": -8,
+            "spinDegPerSecMax": 8,
+            "orbitDegPerSec": 1.5,
+            "orbitPhaseDeg": 0.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91010
+          }
+        },
+
+        {
+          "order": -10,
+          "wrap": true,
+          "behindAlpha": 0.40,
+          "frontAlpha": 0.215,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 2600,
+            "radiusPx": 145,
+            "widthPx": 85,
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+            "scaleMin": 0.04,
+            "scaleMax": 0.12,
+            "spinDegPerSecMin": -16,
+            "spinDegPerSecMax": 16,
+            "orbitDegPerSec": 4.2,
+            "orbitPhaseDeg": 22.0,
+            "tiltDeg": 80.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91020
+          }
+        },
+
+        {
+          "order": 0,
+          "wrap": true,
+          "behindAlpha": 0.22,
+          "frontAlpha": 0.35,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 3200,
+            "radiusPx": 112,
+            "widthPx": 55,
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+            "scaleMin": 0.05,
+            "scaleMax": 0.16,
+            "spinDegPerSecMin": -22,
+            "spinDegPerSecMax": 22,
+            "orbitDegPerSec": 7.5,
+            "orbitPhaseDeg": 38.0,
+            "tiltDeg": 80.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91030
+          }
+        },
+
+        {
+          "order": 15,
+          "wrap": true,
+          "behindAlpha": 0.10,
+          "frontAlpha": 0.20,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 2200,
+            "radiusPx": 86,
+            "widthPx": 28,
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+            "scaleMin": 0.03,
+            "scaleMax": 0.09,
+            "spinDegPerSecMin": -215,
+            "spinDegPerSecMax": 215,
+            "orbitDegPerSec": 18.0,
+            "orbitPhaseDeg": 10.0,
+            "tiltDeg": 80.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91040
+          }
+        },
+
+        {
+          "order": 30,
+          "wrap": true,
+          "behindAlpha": 0.30,
+          "frontAlpha": 0.45,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 1800,
+            "radiusPx": 58,
+            "widthPx": 10,
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+            "scaleMin": 0.03,
+            "scaleMax": 0.07,
+            "spinDegPerSecMin": -55,
+            "spinDegPerSecMax": 55,
+            "orbitDegPerSec": 52.0,
+            "orbitPhaseDeg": 0.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91050
+          }
+        },
+
+        {
+          "order": 31,
+          "wrap": true,
+          "behindAlpha": 0.20,
+          "frontAlpha": 0.25,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 900,
+            "radiusPx": 62,
+            "widthPx": 26,
+            "spritesDir": "textures/base/sprite/asteroids/belt/",
+            "maxFrames": 8,
+            "scaleMin": 0.03,
+            "scaleMax": 0.06,
+            "spinDegPerSecMin": -65,
+            "spinDegPerSecMax": 65,
+            "orbitDegPerSec": 52.0,
+            "orbitPhaseDeg": 180.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91051
+          }
+        }
+      ,
+
+
+
+        {
+          "order": 33,
+          "wrap": true,
+          "behindAlpha": 0.10,
+          "frontAlpha": 0.23,
+          "cluster": {
+            "crispSprite": true,
+            "type": "asteroid_belt",
+            "count": 4900,
+            "radiusPx": 225,
+            "widthPx": 462,
+            "spritesDir": "textures/base/sprite/planet/earth/",
+            "maxFrames": 8,
+            "scaleMin": 0.03,
+            "scaleMax": 0.06,
+            "spinDegPerSecMin": -65,
+            "spinDegPerSecMax": 65,
+            "orbitDegPerSec": 2.0,
+            "orbitPhaseDeg": 180.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91051
+          }
+        }
+
+      ,
+
+        {
+          "order": 33,
+          "wrap": true,
+          "behindAlpha": 0.10,
+          "frontAlpha": 0.23,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 4900,
+            "radiusPx": 225,
+            "widthPx": 62,
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+            "scaleMin": 0.03,
+            "scaleMax": 0.06,
+            "spinDegPerSecMin": -65,
+            "spinDegPerSecMax": 65,
+            "orbitDegPerSec": 2.0,
+            "orbitPhaseDeg": 180.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 91051
+          }
+        }
+
+      ]
+    }
+  ]
+}

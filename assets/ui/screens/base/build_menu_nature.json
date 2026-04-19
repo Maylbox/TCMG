@@ -1,0 +1,94 @@
+{
+  "id": "base:build_menu_nature",
+
+  "layers": [
+    {
+      "id": "main",
+      "z": 100,
+
+      "widgets": [
+        {
+          "type": "hex_button",
+          "id": "btn_close_build",
+          "z": 10,
+
+          "hex": "base:ui/hex_big",
+          "icon": "base:ui/icon/common/cross",
+
+          "pos": [32, 58],
+          "size": [96, 96],
+
+          "iconSize": [64, 64],
+          "tooltip": "Close",
+
+          "action": { "type": "base:close" }
+        },
+
+        {
+          "type": "hex_strip",
+          "id": "strip_categories",
+          "z": 5,
+
+          "hex": "base:ui/hex_small",
+          "pos": [144, 90],
+          "size": [640, 64],
+
+          "iconSize": [48, 48],
+          "spacing": 72,
+          "centered": true,
+
+          "items": [
+            {
+              "id": "cat_nature",
+              "icon": "base:tree1",
+              "tooltip": "Nature",
+              "action": { "type": "base:open_screen", "args": { "screen": "base:build_menu_nature" } }
+            },
+            {
+              "id": "cat_machines",
+              "icon": "base:ui/icon/build/build",
+              "tooltip": "Machines",
+              "action": { "type": "base:open_screen", "args": { "screen": "base:build_menu_machines" } }
+            }
+          ]
+        },
+
+        {
+          "type": "hex_strip",
+          "id": "strip_categories2",
+          "z": 5,
+
+          "hex": "base:ui/hex_small",
+          "pos": [200, 200],
+          "size": [64, 64],
+
+          "iconSize": [64, 64],
+          "spacing": 64,
+          "centered": false,
+          "visibleSlots": 0,
+
+          "items": [
+            {
+              "id": "place_tree_1",
+              "icon": "base:solar_panel",
+              "tooltip": "Tree (test)",
+              "action": {
+                "type": "base:set_build_item",
+                "args": { "placeable": "base:solar_panel" }
+              }
+            },
+            {
+              "id": "place_tree_2",
+              "icon": "base:big_solar_panel",
+              "tooltip": "Tree variant (test)",
+              "action": {
+                "type": "base:set_build_item",
+                "args": { "placeable": "base:big_solar_panel" }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "base:build_confirm",
+  "layers": [
+    {
+      "id": "main",
+      "z": 5000,
+      "widgets": [
+        {
+          "type": "hex_button",
+          "id": "btn_cancel",
+          "z": 10,
+          "hex": "base:ui/hex_small",
+          "pos": [100, 100],
+          "size": [64, 64],
+          "icon": "base:ui/icon/common/cross",
+          "iconScale": 1.0,
+          "iconTiltDeg": 0,
+          "action": { "type": "base:build_confirm_cancel", "args": {} }
+        },
+        {
+          "type": "hex_button",
+          "id": "btn_accept",
+          "z": 10,
+          "hex": "base:ui/hex_small",
+          "pos": [180, 100],
+          "size": [64, 64],
+          "icon": "base:ui/icon/build/build",
+          "iconScale": 1.0,
+          "iconTiltDeg": 0,
+          "action": { "type": "base:build_confirm_accept", "args": {} }
+        }
+      ]
+    }
+  ]
+}

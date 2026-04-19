@@ -1,0 +1,111 @@
+{
+  "id": "base:surface_menu",
+
+  "layers": [
+    {
+      "id": "main",
+      "z": 100,
+
+      "widgets": [
+        {
+          "type": "hex_button",
+          "id": "btn_slot_1",
+          "z": 1,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/common/cross",
+
+          "pos": [480, 58],
+          "size": [64, 64],
+
+          "iconSize": [48, 48],
+          "tooltip": "Todo",
+
+          "action": { "type": "base:exit_game" }
+        },
+
+        {
+          "type": "hex_button",
+          "id": "btn_build",
+          "z": 1,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/build/build",
+
+          "pos": [544, 58],
+          "size": [64, 64],
+
+          "iconSize": [64, 64],
+          "tooltip": "Build",
+
+          "action": {
+            "type": "base:sequence",
+            "args": {
+              "actions": [
+                { "type": "base:open_screen", "args": { "screen": "base:build_menu" } },
+                { "type": "base:close_screen", "args": { "screen": "base:surface_menu" } }
+              ]
+            }
+          }
+        },
+
+        {
+          "type": "hex_button",
+          "id": "btn_slot_3",
+          "z": 1,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/common/cross",
+
+          "pos": [608, 58],
+          "size": [64, 64],
+
+          "iconSize": [48, 48],
+          "tooltip": "Todo",
+
+          "action": { "type": "base:exit_game" }
+        },
+
+        {
+          "type": "hex_button",
+          "id": "btn_research",
+          "z": 1,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/research/research",
+
+          "pos": [672, 58],
+          "size": [64, 64],
+
+          "iconSize": [64, 64],
+          "tooltip": "Research",
+
+          "action": {
+            "type": "base:open_scene",
+            "args": { "scene": "base:research_world" }
+          }
+        },
+
+        {
+          "type": "hex_button",
+          "id": "btn_slot_5",
+          "z": 1,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/common/cross",
+
+          "pos": [736, 58],
+          "size": [64, 64],
+
+          "iconSize": [48, 48],
+          "tooltip": "Todo",
+
+          "action": {
+            "type": "base:open_scene",
+            "args": { "scene": "base:solar_map" }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,449 @@
+{
+  "id": "sol_map",
+  "solarSystem": "sol",
+  "parent": "",
+  "index": 0,
+
+  "size": 4096,
+
+  "generator": {
+    "type": "base:space_bg_v1"
+  },
+  "start": {
+    "selectedBody": "earth",
+    "follow": true,
+    "zoom": 2.0
+  },
+  "background": {
+    "groundPalette": [
+      { "tile": "base:space_black", "weight": 1297 },
+      { "tile": "base:space_star_a", "weight": 13 },
+      { "tile": "base:space_star_b", "weight": 13 },
+      { "tile": "base:space_star_c", "weight": 13 },
+      { "tile": "base:space_star_d", "weight": 13 }
+    ]
+  },
+
+  "bodies": [
+    {
+      "id": "sun",
+      "framesDir": "textures/base/sprite/sun/sol2/",
+      "fps": 6,
+      "scale": 2.5,
+      "anchor": { "type": "map_center", "offsetPx": [0, 0] }
+    },
+    {
+      "id": "sol_anchor",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "fps": 0,
+      "anchor": { "type": "map_center", "offsetPx": [0, 0] }
+    },
+
+    {
+      "id": "mercury",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 1,
+      "scale": 0.65,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 240, "periodSeconds": 8.0, "phaseDeg": 210 },
+      "onClick": { "openLocation": "mercury_surface", "seedSalt": 3003 }
+    },
+    {
+      "id": "venus",
+      "framesDir": "textures/base/sprite/planet/venus/",
+      "fps": 5,
+      "scale": 0.9,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 380, "periodSeconds": 13.0, "phaseDeg": 310 },
+      "onClick": { "openLocation": "venus_surface", "seedSalt": 4004 }
+    },
+    {
+      "id": "earth",
+      "framesDir": "textures/base/sprite/planet/earth/",
+      "uiIcon": "base:planet/earth/211681637-0",
+      "uiIconSize": [64, 64],
+      "fps": 5,
+      "scale": 1.0,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 540, "periodSeconds": 18.0, "phaseDeg": 0 },
+      "onClick": { "openLocation": "earth_surface", "seedSalt": 1001 }
+    },
+    {
+      "id": "moon",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "uiIcon": "base:moon/luna/9ec53637-be26-4b57-9934-ff7c08d5b6b5-0",
+      "uiIconSize": [64, 64],
+      "fps": 3,
+      "scale": 0.5,
+      "orbit": { "parent": "earth", "radiusPx": 86, "periodSeconds": 9.0, "phaseDeg": 120 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 2002 }
+    },
+    {
+      "id": "station",
+      "framesDir": "textures/base/sprite/moon/station/",
+      "fps": 3,
+      "orbit": { "parent": "earth", "radiusPx": 40, "periodSeconds": 4.4, "phaseDeg": 120 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 2102 }
+    },
+    {
+      "id": "lunar_station",
+      "framesDir": "textures/base/sprite/moon/station/",
+      "fps": 3,
+      "orbit": { "parent": "moon", "radiusPx": 20, "periodSeconds": 2.7, "phaseDeg": 120 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 2202 }
+    },
+    {
+      "id": "mars",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 2,
+      "scale": 0.55,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 770, "periodSeconds": 30.0, "phaseDeg": 40 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 5005 }
+    },
+    {
+      "id": "phobos",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 3,
+      "scale": 0.25,
+      "orbit": { "parent": "mars", "radiusPx": 54, "periodSeconds": 6.0, "phaseDeg": 120 },
+      "onClick": { "openLocation": "phobos_surface", "seedSalt": 6006 }
+    },
+    {
+      "id": "deimos",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 8,
+      "scale": 0.125,
+      "orbit": { "parent": "mars", "radiusPx": 80, "periodSeconds": 7.5, "phaseDeg": 200 }
+    },
+    {
+      "id": "asteroid_belt",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "fps": 0,
+
+      "orbit": { "parent": "sol_anchor", "radiusPx": 0, "periodSeconds": 9999.0, "phaseDeg": 0 },
+
+      "cluster": {
+        "type": "asteroid_belt",
+        "wrap": false,
+        "count": 1000,
+        "radiusPx": 1090,
+        "widthPx": 20,
+        "spritesDir": "textures/base/sprite/asteroids/asteroid_gray/",
+        "maxFrames": 8,
+        "scaleMin": 0.6,
+        "scaleMax": 1.2,
+        "spinDegPerSecMin": -15,
+        "spinDegPerSecMax": 15,
+        "orbitDegPerSec": 1.0,
+        "orbitPhaseDeg": 0.0,
+        "seedSalt": 9001
+      }
+    },
+    {
+      "id": "saturn",
+      "framesDir": "textures/base/sprite/planet/venus/",
+      "fps": 8,
+      "scale": 1.6,
+      "spriteTiltDeg": 35.0,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 2000, "periodSeconds": 75, "phaseDeg": 30 },
+
+      "decorations": [
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.25,
+          "frontAlpha": 0.45,
+          "order": -1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 420,
+            "radiusPx": 64,
+            "widthPx": 6,
+
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+
+            "scaleMin": 0.030,
+            "scaleMax": 0.060,
+
+            "spinDegPerSecMin": -4,
+            "spinDegPerSecMax": 4,
+
+            "orbitDegPerSec": 6,
+            "orbitPhaseDeg": 0,
+
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+
+            "lensStrength": 0.0,
+            "seedSalt": 2001
+          }
+        },
+
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.55,
+          "frontAlpha": 0.95,
+          "order": 0,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 1200,
+            "radiusPx": 78,
+            "widthPx": 8,
+
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+
+            "scaleMin": 0.035,
+            "scaleMax": 0.075,
+
+            "spinDegPerSecMin": -6,
+            "spinDegPerSecMax": 6,
+
+            "orbitDegPerSec": 8,
+            "orbitPhaseDeg": 12,
+
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+
+            "lensStrength": 0.0,
+            "seedSalt": 2002
+          }
+        },
+
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.10,
+          "frontAlpha": 0.18,
+          "order": 1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 180,
+            "radiusPx": 88,
+            "widthPx": 2,
+
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+
+            "scaleMin": 0.020,
+            "scaleMax": 0.040,
+
+            "spinDegPerSecMin": -2,
+            "spinDegPerSecMax": 2,
+
+            "orbitDegPerSec": 6,
+            "orbitPhaseDeg": 22,
+
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+
+            "lensStrength": 0.0,
+            "seedSalt": 2003
+          }
+        },
+
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.35,
+          "frontAlpha": 0.70,
+          "order": 2,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 700,
+            "radiusPx": 96,
+            "widthPx": 10,
+
+            "spritesDir": "textures/base/sprite/asteroids/asteroid_orange/",
+            "maxFrames": 8,
+
+            "scaleMin": 0.030,
+            "scaleMax": 0.065,
+
+            "spinDegPerSecMin": -6,
+            "spinDegPerSecMax": 6,
+
+            "orbitDegPerSec": 9,
+            "orbitPhaseDeg": 35,
+
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+
+            "lensStrength": 0.0,
+            "seedSalt": 2004
+          }
+        }
+      ]
+    },
+    {
+      "id": "europa",
+      "framesDir": "textures/base/sprite/moon/europa/",
+      "scale": 0.4,
+      "fps": 1.2,
+      "orbit": { "parent": "saturn", "radiusPx": 110, "periodSeconds": 10.0, "phaseDeg": 20 },
+      "onClick": { "openLocation": "mercury_surface", "seedSalt": 7101 }
+    },
+
+
+
+    {
+      "id": "alpha_centauri_center",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "fps": 0,
+      "anchor": { "type": "map_center", "offsetPx": [9000, 5200] }
+    },
+
+    {
+      "id": "toliman",
+      "framesDir": "textures/base/sprite/sun/alpha_a/",
+      "fps": 0,
+      "orbit": { "parent": "alpha_centauri_center", "radiusPx": 1520, "periodSeconds": 90.0, "phaseDeg": 180 }
+    },
+    {
+      "id": "rigel_kentaurus",
+      "framesDir": "textures/base/sprite/sun/sol/",
+      "fps": 0,
+      "orbit": { "parent": "alpha_centauri_center", "radiusPx": 1520, "periodSeconds": 90.0, "phaseDeg": 0 }
+    },
+
+    {
+      "id": "alpha_a_anchor",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "fps": 0,
+      "orbit": { "parent": "toliman", "radiusPx": 0, "periodSeconds": 9999.0, "phaseDeg": 0 }
+    },
+    {
+      "id": "alpha_b_anchor",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "fps": 0,
+      "orbit": { "parent": "rigel_kentaurus", "radiusPx": 0, "periodSeconds": 9999.0, "phaseDeg": 0 }
+    },
+
+    {
+      "id": "perithus",
+      "framesDir": "textures/base/sprite/planet/mercury/",
+      "fps": 1.2,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 140, "periodSeconds": 10.0, "phaseDeg": 20 },
+      "onClick": { "openLocation": "mercury_surface", "seedSalt": 7101 }
+    },
+    {
+      "id": "dia",
+      "framesDir": "textures/base/sprite/planet/venus/",
+      "fps": 0.8,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 200, "periodSeconds": 14.0, "phaseDeg": 85 },
+      "onClick": { "openLocation": "venus_surface", "seedSalt": 7102 }
+    },
+    {
+      "id": "ixion",
+      "framesDir": "textures/base/sprite/planet/earth/",
+      "fps": 2.2,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 265, "periodSeconds": 18.0, "phaseDeg": 140 },
+      "onClick": { "openLocation": "earth_surface", "seedSalt": 7103 }
+    },
+    {
+      "id": "caelis",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 1.4,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 350, "periodSeconds": 26.0, "phaseDeg": 200 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 7104 }
+    },
+    {
+      "id": "koronus",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 1.0,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 470, "periodSeconds": 38.0, "phaseDeg": 250 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 7105 }
+    },
+    {
+      "id": "idamon",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 0.9,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 610, "periodSeconds": 54.0, "phaseDeg": 300 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 7106 }
+    },
+    {
+      "id": "hypseus",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 0.7,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 760, "periodSeconds": 70.0, "phaseDeg": 340 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 7107 }
+    },
+    {
+      "id": "anton",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 0.7,
+      "orbit": { "parent": "alpha_a_anchor", "radiusPx": 920, "periodSeconds": 88.0, "phaseDeg": 15 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 7108 }
+    },
+
+    {
+      "id": "rhoetus",
+      "framesDir": "textures/base/sprite/planet/mercury/",
+      "fps": 1.1,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 130, "periodSeconds": 9.5, "phaseDeg": 10 },
+      "onClick": { "openLocation": "mercury_surface", "seedSalt": 7201 }
+    },
+    {
+      "id": "chiron",
+      "framesDir": "textures/base/sprite/planet/venus/",
+      "fps": 0.9,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 190, "periodSeconds": 13.0, "phaseDeg": 70 },
+      "onClick": { "openLocation": "venus_surface", "seedSalt": 7202 }
+    },
+    {
+      "id": "phiremedes",
+      "framesDir": "textures/base/sprite/planet/earth/",
+      "fps": 2.0,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 255, "periodSeconds": 17.0, "phaseDeg": 120 },
+      "onClick": { "openLocation": "earth_surface", "seedSalt": 7203 }
+    },
+    {
+      "id": "dictys",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 1.2,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 330, "periodSeconds": 24.0, "phaseDeg": 180 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 7204 }
+    },
+    {
+      "id": "amycus",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 1.0,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 440, "periodSeconds": 34.0, "phaseDeg": 230 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 7205 }
+    },
+    {
+      "id": "cyllarus",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 0.95,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 570, "periodSeconds": 48.0, "phaseDeg": 280 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 7206 }
+    },
+    {
+      "id": "eurytion",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "fps": 0.9,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 710, "periodSeconds": 62.0, "phaseDeg": 320 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 7207 }
+    },
+    {
+      "id": "pholus",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 0.75,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 860, "periodSeconds": 78.0, "phaseDeg": 350 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 7208 }
+    },
+    {
+      "id": "argius",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 0.75,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 1010, "periodSeconds": 96.0, "phaseDeg": 25 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 7209 }
+    },
+    {
+      "id": "beinor",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "fps": 0.75,
+      "orbit": { "parent": "alpha_b_anchor", "radiusPx": 1180, "periodSeconds": 116.0, "phaseDeg": 60 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 7210 }
+    }
+  ]
+}

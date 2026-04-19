@@ -1,0 +1,96 @@
+{
+  "id": "base:map_menu",
+
+  "layers": [
+    {
+      "id": "main",
+      "z": 100,
+
+      "widgets": [
+        {
+          "type": "hex_button",
+          "id": "btn_planet",
+          "z": 0,
+
+          "hex": "base:ui/hex_big",
+          "pos": [592, 30],
+          "size": [96, 96],
+          "action": { "type": "base:cycle_map_planet" }
+        },
+        {
+          "type": "hex_button",
+          "id": "btn_build",
+          "z": 1,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/resource/electricity",
+
+          "pos": [666, 104],
+          "size": [64, 64],
+
+          "iconSize": [64, 64],
+          "tooltip": "Build",
+
+          "action": {
+            "type": "base:open_screen",
+            "args": { "screen": "base:build_menu" }
+          }
+
+        },
+
+        {
+          "type": "hex_button",
+          "id": "btn_research",
+          "z": 1,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/research/research",
+
+          "pos": [550, 104],
+          "size": [64, 64],
+
+          "iconSize": [64, 64],
+          "tooltip": "Research",
+
+          "action": {
+            "type": "base:open_scene",
+            "args": { "scene": "base:research_world" }
+          }
+        },
+        {
+          "type": "hex_button",
+          "id": "btn_close",
+          "z": 3,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/common/cross",
+
+          "pos": [710, 58],
+          "size": [64, 64],
+
+          "iconSize": [48, 48],
+          "tooltip": "Exit game",
+
+          "action": { "type": "base:exit_game" }
+        },
+
+        {
+          "type": "hex_button",
+          "id": "btn_close",
+          "z": 2,
+
+          "hex": "base:ui/hex_small",
+          "icon": "base:ui/icon/common/cross",
+
+          "pos": [506, 58],
+          "size": [64, 64],
+
+          "iconSize": [48, 48],
+          "tooltip": "Exit game",
+
+          "action": { "type": "base:exit_game" }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "moon_surface",
+  "width": 1024,
+  "height": 1024,
+  "generator": {
+    "type": "base:noise_biome_v1",
+    "scale": 0.02,
+    "octaves": 4,
+    "persistence": 0.5
+  },
+
+  "voidBiome": {
+    "groundPalette": [
+      { "tile": "base:lunar_regolith", "weight": 8 },
+      { "tile": "base:lunar_crater_1", "weight": 1 }
+    ]
+  },
+
+  "biomes": [
+    {
+      "id": "lunar_regolith",
+      "threshold": 0.53,
+      "groundPalette": [
+        {
+          "tile": "base:lunar_regolith",
+          "weight": 100
+        },
+        { "tile": "base:lunar_crater_1", "weight": 1 },
+        { "tile": "base:lunar_crater_2", "weight": 1 }
+      ]
+    },
+    {
+      "id": "mountains",
+      "threshold": 1.0,
+      "groundPalette": [
+        { "tile": "base:lunar_regolith", "weight": 30 },
+        { "tile": "base:lunar_crater_1", "weight": 1 },
+        { "tile": "base:lunar_crater_2", "weight": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1019 @@
+{
+  "id": "sol_map_blackhole_v2_10x",
+  "solarSystem": "sol",
+  "parent": "",
+  "index": 0,
+  "start": {
+    "selectedBody": "black_hole_2",
+    "follow": true,
+    "zoom": 8
+  },
+  "generator": {
+    "type": "base:space_bg_v1"
+  },
+
+  "background": {
+    "groundPalette": [
+      { "tile": "base:space_black", "weight": 1600 },
+      { "tile": "base:space_star_a", "weight": 9 },
+      { "tile": "base:space_star_b", "weight": 9 },
+      { "tile": "base:space_star_c", "weight": 9 },
+      { "tile": "base:space_star_d", "weight": 9 }
+    ]
+  },
+
+  "bodies": [
+    {
+      "id": "black_hole_2",
+      "framesDir": "textures/base/sprite/sun/sola/",
+      "uiIcon": "base:sun/sola/2768082615-0",
+      "uiIconSize": [128, 128],
+      "fps": 25,
+      "scale": 6,
+      "spriteTiltDeg": 35.0,
+      "iconTiltDeg": 35.0,
+      "anchor": { "type": "map_center", "offsetPx": [0, 0] },
+
+      "decorations": [
+        {
+          "order": -200,
+          "wrap": false,
+          "renderBehind": true,
+          "forceBehindBody": true,
+          "behindAlpha": 0.65,
+          "frontAlpha": 0.65,
+          "offsetX": 0,
+          "offsetY": 0,
+          "cluster": {
+            "type": "quasar_jet",
+            "renderMode": "shader",
+
+            "widthPx": 14,
+            "lengthPx": 1600,
+            "jetAttach": "start",
+            "speedPxPerSec": 220,
+            "jetTiltDeg": 215,
+            "allowLineTilt": false,
+            "seedSalt": 92012,
+
+            "shaderCoreColor": [0.96, 0.98, 1.00, 1.0],
+            "shaderHotColor":  [0.72, 0.86, 1.00, 1.0],
+            "shaderWarmColor": [0.38, 0.60, 0.95, 1.0],
+            "shaderDustColor": [0.08, 0.16, 0.34, 1.0],
+            "shaderEdgeColor": [0.90, 0.96, 1.00, 1.0],
+
+            "shaderGlow": 1.45,
+            "shaderSharpness": 2.6,
+            "shaderNoiseScaleA": 0.0022,
+            "shaderNoiseScaleB": 0.0100,
+            "shaderFlowSpeed": 0.80,
+            "shaderBandStrength": 0.0,
+            "shaderDetailStrength": 0.55,
+            "shaderEdgeSoftness": 0.12
+          }
+        },
+        {
+          "order": -199,
+          "wrap": false,
+          "renderBehind": true,
+          "forceBehindBody": true,
+          "behindAlpha": 0.95,
+          "frontAlpha": 0.95,
+          "offsetX": 0,
+          "offsetY": 0,
+          "cluster": {
+            "type": "quasar_jet",
+            "renderMode": "shader",
+
+            "widthPx": 14,
+            "lengthPx": 1600,
+            "jetAttach": "start",
+            "speedPxPerSec": 220,
+            "jetTiltDeg": 35,
+            "allowLineTilt": false,
+            "seedSalt": 92013,
+
+            "shaderCoreColor": [0.96, 0.98, 1.00, 1.0],
+            "shaderHotColor":  [0.72, 0.86, 1.00, 1.0],
+            "shaderWarmColor": [0.38, 0.60, 0.95, 1.0],
+            "shaderDustColor": [0.08, 0.16, 0.34, 1.0],
+            "shaderEdgeColor": [0.90, 0.96, 1.00, 1.0],
+
+            "shaderGlow": 1.45,
+            "shaderSharpness": 2.6,
+            "shaderNoiseScaleA": 0.0022,
+            "shaderNoiseScaleB": 0.0100,
+            "shaderFlowSpeed": 0.80,
+            "shaderBandStrength": 0.0,
+            "shaderDetailStrength": 0.55,
+            "shaderEdgeSoftness": 0.12
+          }
+        },
+        {
+          "order": -160,
+          "wrap": true,
+          "behindAlpha": 0.34,
+          "frontAlpha": 0.34,
+          "cluster": {
+            "type": "asteroid_belt",
+            "renderMode": "shader",
+
+            "radiusPx": 160,
+            "widthPx": 500,
+            "orbitDegPerSec": 34.0,
+            "orbitPhaseDeg": 0.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 94001,
+
+            "shaderCoreColor": [0.92, 0.96, 1.00, 1.0],
+            "shaderHotColor":  [0.62, 0.76, 0.98, 1.0],
+            "shaderWarmColor": [0.30, 0.45, 0.78, 1.0],
+            "shaderDustColor": [0.06, 0.10, 0.20, 1.0],
+            "shaderEdgeColor": [0.82, 0.90, 1.00, 1.0],
+
+            "shaderGlow": 0.70,
+            "shaderSharpness": 1.9,
+            "shaderNoiseScaleA": 0.012,
+            "shaderNoiseScaleB": 0.038,
+            "shaderFlowSpeed": 0.22,
+            "shaderBandStrength": 0.72,
+            "shaderDetailStrength": 0.96,
+            "shaderEdgeSoftness": 0.24,
+
+            "particleCount": 5200,
+            "particleScaleMin": 0.028,
+            "particleScaleMax": 0.090,
+            "particleAlphaMin": 0.14,
+            "particleAlphaMax": 0.52,
+            "particleTangentialStretch": 2.8,
+            "particleClumpiness": 0.76,
+            "particleLaneCount": 12,
+            "particleJitterPx": 12,
+            "particleBrightFraction": 0.16
+          }
+        },
+        {
+          "order": -140,
+          "wrap": true,
+          "behindAlpha": 0.28,
+          "frontAlpha": 0.28,
+          "cluster": {
+            "type": "asteroid_belt",
+            "renderMode": "shader",
+
+            "radiusPx": 320,
+            "widthPx": 1220,
+            "orbitDegPerSec": 16.0,
+            "orbitPhaseDeg": 0.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 94002,
+
+            "shaderCoreColor": [0.64, 0.71, 0.82, 1.0],
+            "shaderHotColor":  [0.44, 0.55, 0.73, 1.0],
+            "shaderWarmColor": [0.24, 0.32, 0.46, 1.0],
+            "shaderDustColor": [0.07, 0.09, 0.14, 1.0],
+            "shaderEdgeColor": [0.70, 0.78, 0.90, 1.0],
+
+            "shaderGlow": 0.34,
+            "shaderSharpness": 1.35,
+            "shaderNoiseScaleA": 0.008,
+            "shaderNoiseScaleB": 0.022,
+            "shaderFlowSpeed": 0.11,
+            "shaderBandStrength": 0.82,
+            "shaderDetailStrength": 1.02,
+            "shaderEdgeSoftness": 0.30,
+
+            "particleCount": 3200,
+            "particleScaleMin": 0.020,
+            "particleScaleMax": 0.065,
+            "particleAlphaMin": 0.10,
+            "particleAlphaMax": 0.34,
+            "particleTangentialStretch": 2.2,
+            "particleClumpiness": 0.70,
+            "particleLaneCount": 10,
+            "particleJitterPx": 16,
+            "particleBrightFraction": 0.10
+          }
+        },
+        {
+          "order": -120,
+          "wrap": true,
+          "behindAlpha": 0.16,
+          "frontAlpha": 0.16,
+          "cluster": {
+            "type": "asteroid_belt",
+            "renderMode": "shader",
+
+            "radiusPx": 710,
+            "widthPx": 1320,
+            "orbitDegPerSec": 7.5,
+            "orbitPhaseDeg": 0.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 94003,
+
+            "shaderCoreColor": [0.52, 0.56, 0.62, 1.0],
+            "shaderHotColor":  [0.38, 0.42, 0.49, 1.0],
+            "shaderWarmColor": [0.22, 0.24, 0.30, 1.0],
+            "shaderDustColor": [0.08, 0.08, 0.10, 1.0],
+            "shaderEdgeColor": [0.62, 0.67, 0.74, 1.0],
+
+            "shaderGlow": 0.16,
+            "shaderSharpness": 1.18,
+            "shaderNoiseScaleA": 0.0060,
+            "shaderNoiseScaleB": 0.0160,
+            "shaderFlowSpeed": 0.045,
+            "shaderBandStrength": 0.88,
+            "shaderDetailStrength": 1.08,
+            "shaderEdgeSoftness": 0.34,
+
+            "particleCount": 1800,
+            "particleScaleMin": 0.016,
+            "particleScaleMax": 0.045,
+            "particleAlphaMin": 0.08,
+            "particleAlphaMax": 0.24,
+            "particleTangentialStretch": 1.9,
+            "particleClumpiness": 0.64,
+            "particleLaneCount": 8,
+            "particleJitterPx": 20,
+            "particleBrightFraction": 0.07
+          }
+        },
+        {
+          "order": -100,
+          "wrap": true,
+          "behindAlpha": 0.11,
+          "frontAlpha": 0.11,
+          "cluster": {
+            "type": "asteroid_belt",
+            "renderMode": "shader",
+
+            "radiusPx": 1090,
+            "widthPx": 1520,
+            "orbitDegPerSec": 3.6,
+            "orbitPhaseDeg": 0.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 94004,
+
+            "shaderCoreColor": [0.43, 0.46, 0.52, 1.0],
+            "shaderHotColor":  [0.31, 0.34, 0.40, 1.0],
+            "shaderWarmColor": [0.18, 0.20, 0.24, 1.0],
+            "shaderDustColor": [0.07, 0.07, 0.08, 1.0],
+            "shaderEdgeColor": [0.54, 0.58, 0.64, 1.0],
+
+            "shaderGlow": 0.10,
+            "shaderSharpness": 1.05,
+            "shaderNoiseScaleA": 0.0048,
+            "shaderNoiseScaleB": 0.0120,
+            "shaderFlowSpeed": 0.020,
+            "shaderBandStrength": 0.92,
+            "shaderDetailStrength": 1.12,
+            "shaderEdgeSoftness": 0.38,
+
+            "particleCount": 1100,
+            "particleScaleMin": 0.014,
+            "particleScaleMax": 0.036,
+            "particleAlphaMin": 0.06,
+            "particleAlphaMax": 0.18,
+            "particleTangentialStretch": 1.6,
+            "particleClumpiness": 0.58,
+            "particleLaneCount": 7,
+            "particleJitterPx": 24,
+            "particleBrightFraction": 0.05
+          }
+        },
+        {
+          "order": -90,
+          "wrap": true,
+          "behindAlpha": 0.11,
+          "frontAlpha": 0.11,
+          "cluster": {
+            "type": "asteroid_belt",
+            "renderMode": "shader",
+
+            "radiusPx": 1270,
+            "widthPx": 400,
+            "orbitDegPerSec": 3.6,
+            "orbitPhaseDeg": 0.0,
+            "tiltDeg": 82.0,
+            "tiltDirDeg": 215.0,
+            "seedSalt": 94005,
+
+            "shaderCoreColor": [0.56, 0.62, 0.70, 1.0],
+            "shaderHotColor":  [0.40, 0.46, 0.56, 1.0],
+            "shaderWarmColor": [0.22, 0.27, 0.34, 1.0],
+            "shaderDustColor": [0.06, 0.08, 0.11, 1.0],
+            "shaderEdgeColor": [0.68, 0.76, 0.86, 1.0],
+
+            "shaderGlow": 0.22,
+            "shaderSharpness": 1.28,
+            "shaderNoiseScaleA": 0.0075,
+            "shaderNoiseScaleB": 0.0200,
+            "shaderFlowSpeed": 0.060,
+            "shaderBandStrength": 0.76,
+            "shaderDetailStrength": 1.00,
+            "shaderEdgeSoftness": 0.24,
+
+            "particleCount": 1400,
+            "particleScaleMin": 0.016,
+            "particleScaleMax": 0.042,
+            "particleAlphaMin": 0.08,
+            "particleAlphaMax": 0.22,
+            "particleTangentialStretch": 1.9,
+            "particleClumpiness": 0.66,
+            "particleLaneCount": 9,
+            "particleJitterPx": 12,
+            "particleBrightFraction": 0.06
+          }
+        }
+      ]
+    },
+    {
+      "id": "sol_anchor",
+      "framesDir": "textures/base/sprite/sun/sol2/",
+      "uiIcon": "base:sun/sol2/d7958457-b3ce-44df-8934-8075d16140eb-0",
+      "uiIconSize": [128, 128],
+      "fps": 6,
+      "scale": 2.5,
+      "orbit": { "parent": "black_hole_2", "radiusPx": 515240, "periodSeconds": 99999.0, "phaseDeg": 210 }
+    },
+
+    {
+      "id": "mercury",
+      "framesDir": "textures/base/sprite/planet/mercury/",
+      "uiIcon": "base:planet/mercury/mercury-0",
+      "uiIconSize": [64, 64],
+      "fps": 1,
+      "scale": 0.50,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 220, "periodSeconds": 8.0, "phaseDeg": 210 },
+      "onClick": { "openLocation": "mercury_surface", "seedSalt": 3003 }
+    },
+    {
+      "id": "venus",
+      "framesDir": "textures/base/sprite/planet/venus/",
+      "uiIcon": "base:planet/venus/991798371-0",
+      "uiIconSize": [192, 192],
+      "fps": 5,
+      "scale": 0.95,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 360, "periodSeconds": 12.5, "phaseDeg": 310 },
+      "onClick": { "openLocation": "venus_surface", "seedSalt": 4004 }
+    },
+    {
+      "id": "earth",
+      "framesDir": "textures/base/sprite/planet/earth/",
+      "uiIcon": "base:planet/earth/211681637-0",
+      "uiIconSize": [64, 64],
+      "fps": 5,
+      "scale": 1.0,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 520, "periodSeconds": 16.0, "phaseDeg": 0 },
+      "onClick": { "openLocation": "earth_surface", "seedSalt": 1001 }
+    },
+
+    {
+      "id": "earth_station",
+      "framesDir": "textures/base/sprite/moon/station/",
+      "uiIcon": "base:moon/station/1",
+      "uiIconSize": [64, 64],
+      "fps": 3,
+      "orbit": { "parent": "earth", "radiusPx": 32, "periodSeconds": 3.8, "phaseDeg": 120 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 2102 }
+    },
+    {
+      "id": "moon",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "uiIcon": "base:moon/luna/luna-17",
+      "uiIconSize": [64, 64],
+      "fps": 3,
+      "scale": 0.3333,
+      "orbit": { "parent": "earth", "radiusPx": 58, "periodSeconds": 7.0, "phaseDeg": 120 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 2002 }
+    },
+    {
+      "id": "lunar_station",
+      "framesDir": "textures/base/sprite/moon/station/",
+      "uiIcon": "base:moon/station/1",
+      "uiIconSize": [64, 64],
+      "fps": 3,
+      "orbit": { "parent": "moon", "radiusPx": 18, "periodSeconds": 2.4, "phaseDeg": 120 },
+      "onClick": { "openLocation": "moon_surface", "seedSalt": 2202 }
+    },
+
+    {
+      "id": "mars",
+      "framesDir": "textures/base/sprite/planet/mars/",
+      "uiIcon": "base:planet/mars/mars-0",
+      "uiIconSize": [64, 64],
+      "fps": 2,
+      "scale": 0.85,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 760, "periodSeconds": 22.0, "phaseDeg": 40 },
+      "onClick": { "openLocation": "mars_surface", "seedSalt": 5005 }
+    },
+    {
+      "id": "phobos",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "uiIcon": "base:moon/luna/luna-1",
+      "uiIconSize": [64, 64],
+      "fps": 3,
+      "scale": 0.1667,
+      "orbit": { "parent": "mars", "radiusPx": 48, "periodSeconds": 5.6, "phaseDeg": 120 },
+      "onClick": { "openLocation": "phobos_surface", "seedSalt": 6006 }
+    },
+    {
+      "id": "deimos",
+      "framesDir": "textures/base/sprite/moon/luna/",
+      "uiIcon": "base:moon/luna/luna-29",
+      "uiIconSize": [64, 64],
+      "fps": 8,
+      "scale": 0.08333,
+      "orbit": { "parent": "mars", "radiusPx": 72, "periodSeconds": 7.2, "phaseDeg": 200 }
+    },
+
+    {
+      "id": "asteroid_belt",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "uiIcon": "base:asteroids/asteroid_gray/5",
+      "uiIconSize": [64, 64],
+      "fps": 0,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 0, "periodSeconds": 9999.0, "phaseDeg": 0 },
+
+      "cluster": {
+        "type": "asteroid_belt",
+        "wrap": false,
+        "count": 650,
+        "radiusPx": 1020,
+        "widthPx": 170,
+        "spritesDir": "textures/base/sprite/asteroids/asteroid_gray/",
+        "maxFrames": 8,
+        "scaleMin": 0.55,
+        "scaleMax": 1.15,
+        "spinDegPerSecMin": -18,
+        "spinDegPerSecMax": 18,
+        "orbitDegPerSec": 1.4,
+        "orbitPhaseDeg": 0.0,
+        "seedSalt": 9001,
+        "beltDustColor": [0.298, 0.408, 0.522],
+        "beltDustAlphaMul": 1.0
+      }
+    },
+
+    {
+      "id": "jupiter",
+      "framesDir": "textures/base/sprite/planet/jupiter/",
+      "uiIcon": "base:planet/jupiter/296568671-0",
+      "uiIconSize": [192, 192],
+      "fps": 5,
+      "spriteTiltDeg": 0,
+      "iconTiltDeg": 0,
+      "scale": 2.2,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 1400, "periodSeconds": 40.0, "phaseDeg": 0 },
+      "onClick": { "openLocation": "jupiter_surface", "seedSalt": 8008 }
+    },
+    {
+      "id": "europa",
+      "framesDir": "textures/base/sprite/moon/europa/",
+      "uiIcon": "base:moon/europa/europa-1",
+      "uiIconSize": [64, 64],
+      "scale": 0.4,
+      "fps": 1.2,
+      "orbit": { "parent": "jupiter", "radiusPx": 110, "periodSeconds": 9.5, "phaseDeg": 20 },
+      "onClick": { "openLocation": "europa_surface", "seedSalt": 7101 }
+    },
+
+    {
+      "id": "saturn",
+      "framesDir": "textures/base/sprite/planet/saturn/",
+      "uiIcon": "base:planet/saturn/2932626527-0",
+      "uiIconSize": [192, 192],
+      "fps": 8,
+      "scale": 2.0,
+      "spriteTiltDeg": 35.0,
+      "iconTiltDeg": 35.0,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 1900, "periodSeconds": 55.0, "phaseDeg": 30 },
+
+      "decorations": [
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.22,
+          "frontAlpha": 0.40,
+          "order": -1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 520,
+            "radiusPx": 66,
+            "widthPx": 12,
+            "spritesDir": "textures/base/sprite/planet/saturn/",
+            "maxFrames": 8,
+            "scaleMin": 0.020,
+            "scaleMax": 0.045,
+            "spinDegPerSecMin": -4,
+            "spinDegPerSecMax": 4,
+            "orbitDegPerSec": 6,
+            "orbitPhaseDeg": 0,
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+            "lensStrength": 0.0,
+            "seedSalt": 2001
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.50,
+          "frontAlpha": 0.90,
+          "order": 0,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 1500,
+            "radiusPx": 82,
+            "widthPx": 16,
+            "spritesDir": "textures/base/sprite/planet/saturn/",
+            "maxFrames": 8,
+            "scaleMin": 0.022,
+            "scaleMax": 0.060,
+            "spinDegPerSecMin": -6,
+            "spinDegPerSecMax": 6,
+            "orbitDegPerSec": 8,
+            "orbitPhaseDeg": 12,
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+            "lensStrength": 0.0,
+            "seedSalt": 2002
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.10,
+          "frontAlpha": 0.18,
+          "order": 1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 260,
+            "radiusPx": 100,
+            "widthPx": 6,
+            "spritesDir": "textures/base/sprite/planet/saturn/",
+            "maxFrames": 8,
+            "scaleMin": 0.012,
+            "scaleMax": 0.030,
+            "spinDegPerSecMin": -2,
+            "spinDegPerSecMax": 2,
+            "orbitDegPerSec": 6,
+            "orbitPhaseDeg": 22,
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+            "lensStrength": 0.0,
+            "seedSalt": 2003
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.32,
+          "frontAlpha": 0.70,
+          "order": 2,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 900,
+            "radiusPx": 112,
+            "widthPx": 12,
+            "spritesDir": "textures/base/sprite/planet/saturn/",
+            "maxFrames": 8,
+            "scaleMin": 0.018,
+            "scaleMax": 0.050,
+            "spinDegPerSecMin": -6,
+            "spinDegPerSecMax": 6,
+            "orbitDegPerSec": 9,
+            "orbitPhaseDeg": 35,
+            "tiltDeg": 55,
+            "tiltDirDeg": 210,
+            "lensStrength": 0.0,
+            "seedSalt": 2004
+          }
+        }
+      ]
+    },
+
+    {
+      "id": "uranus",
+      "framesDir": "textures/base/sprite/planet/uranus/",
+      "uiIcon": "base:planet/uranus/1313455560-0",
+      "uiIconSize": [192, 192],
+      "fps": 6,
+      "scale": 1.5,
+      "spriteTiltDeg": 35.0,
+      "iconTiltDeg": 35.0,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 2500, "periodSeconds": 75.0, "phaseDeg": 80 }
+    },
+    {
+      "id": "neptune",
+      "framesDir": "textures/base/sprite/planet/neptune/",
+      "uiIcon": "base:planet/neptune/4000794563-0",
+      "uiIconSize": [192, 192],
+      "fps": 6,
+      "scale": 1.5,
+      "spriteTiltDeg": 35.0,
+      "iconTiltDeg": 35.0,
+      "orbit": { "parent": "sol_anchor", "radiusPx": 3100, "periodSeconds": 95.0, "phaseDeg": 120 }
+    },
+    {
+      "id": "aurelia_anchor",
+      "framesDir": "textures/base/sprite/sun/aurelia/",
+      "uiIcon": "base:sun/aurelia/aurelia-0",
+      "uiIconSize": [128, 128],
+      "fps": 6,
+      "scale": 3.5,
+      "orbit": { "parent": "black_hole_2", "radiusPx": 745240, "periodSeconds": 99999.0, "phaseDeg": 210 }
+    },
+    {
+      "id": "cinder",
+      "framesDir": "textures/base/sprite/planet/cinder/",
+      "uiIcon": "base:planet/cinder/cinder-0",
+      "uiIconSize": [64, 64],
+      "fps": 2,
+      "scale": 0.78,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 260, "periodSeconds": 8.2, "phaseDeg": 210 },
+      "onClick": { "openLocation": "cinder_surface", "seedSalt": 5101 }
+    },
+
+    {
+      "id": "emberbelt",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "uiIcon": "base:asteroids/emberbelt/4",
+      "uiIconSize": [64, 64],
+      "fps": 0,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 0, "periodSeconds": 9999.0, "phaseDeg": 0 },
+      "cluster": {
+        "type": "asteroid_belt",
+        "wrap": false,
+        "densityPerMpx2": 800,
+        "radiusPx": 360,
+        "widthPx": 100,
+        "spritesDir": "textures/base/sprite/asteroids/emberbelt/",
+        "maxFrames": 10,
+        "scaleMin": 0.35,
+        "scaleMax": 0.42,
+        "spinDegPerSecMin": -22,
+        "spinDegPerSecMax": 22,
+        "orbitDegPerSec": 1.05,
+        "orbitPhaseDeg": 18.0,
+        "seedSalt": 5199,
+        "beltDustColor": [0.62, 0.35, 0.22],
+        "beltDustAlphaMul": 1.0
+      }
+    },
+    {
+      "id": "verdant",
+      "framesDir": "textures/base/sprite/planet/verdant/",
+      "uiIcon": "base:planet/verdant/verdant-0",
+      "uiIconSize": [64, 64],
+      "fps": 6,
+      "scale": 1.05,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 650, "periodSeconds": 13.2, "phaseDeg": 0 },
+      "onClick": { "openLocation": "verdant_surface", "seedSalt": 5103 }
+    },
+
+    {
+      "id": "silk",
+      "framesDir": "textures/base/sprite/planet/silk/",
+      "uiIcon": "base:planet/silk/silk-0",
+      "uiIconSize": [64, 64],
+      "fps": 3,
+      "scale": 0.45,
+      "orbit": { "parent": "verdant", "radiusPx": 92, "periodSeconds": 6.4, "phaseDeg": 120 },
+      "onClick": { "openLocation": "silk_surface", "seedSalt": 5113 }
+    },
+
+    {
+      "id": "mirror_glass_anchor",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "scale": 0,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 1220, "periodSeconds": 28.8, "phaseDeg": 310 }
+    },
+    {
+      "id": "mirror",
+      "framesDir": "textures/base/sprite/planet/mirrorglass/",
+      "uiIcon": "base:planet/mirrorglass/mirrorglass-0",
+      "uiIconSize": [64, 64],
+      "fps": 4,
+      "scale": 0.98,
+      "orbit": { "parent": "mirror_glass_anchor", "radiusPx": 70, "periodSeconds": 10, "phaseDeg": 360 },
+      "onClick": { "openLocation": "mirror_surface", "seedSalt": 5102 }
+    },
+    {
+      "id": "glass",
+      "framesDir": "textures/base/sprite/planet/mirrorglass/",
+      "uiIcon": "base:planet/mirrorglass/mirrorglass-0",
+      "uiIconSize": [64, 64],
+      "fps": 4,
+      "scale": 0.98,
+      "orbit": { "parent": "mirror_glass_anchor", "radiusPx": 70, "periodSeconds": 10, "phaseDeg": 180 },
+      "onClick": { "openLocation": "glass_surface", "seedSalt": 5102 }
+    },
+    {
+      "id": "thunderhead",
+      "framesDir": "textures/base/sprite/planet/thunderhead/",
+      "uiIcon": "base:planet/thunderhead/thunderhead-0",
+      "uiIconSize": [192, 192],
+      "fps": 5,
+      "scale": 2.25,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 1780, "periodSeconds": 40.0, "phaseDeg": 30 },
+      "onClick": { "openLocation": "thunderhead_surface", "seedSalt": 5105 }
+    },
+
+    {
+      "id": "ion",
+      "framesDir": "textures/base/sprite/planet/ion/",
+      "uiIcon": "base:planet/ion/ion-0",
+      "uiIconSize": [64, 64],
+      "fps": 8,
+      "scale": 0.42,
+      "orbit": { "parent": "thunderhead", "radiusPx": 140, "periodSeconds": 9.1, "phaseDeg": 40 },
+      "onClick": { "openLocation": "ion_surface", "seedSalt": 5121 }
+    },
+
+    {
+      "id": "brine",
+      "framesDir": "textures/base/sprite/planet/brine/",
+      "uiIcon": "base:planet/brine/brine-0",
+      "uiIconSize": [64, 64],
+      "fps": 2,
+      "scale": 0.36,
+      "orbit": { "parent": "thunderhead", "radiusPx": 260, "periodSeconds": 12.8, "phaseDeg": 210 },
+      "onClick": { "openLocation": "brine_surface", "seedSalt": 5122 }
+    },
+
+    {
+      "id": "halo",
+      "framesDir": "textures/base/sprite/planet/halo/",
+      "uiIcon": "base:planet/halo/halo-0",
+      "uiIconSize": [192, 192],
+      "fps": 6,
+      "scale": 2.0,
+      "spriteTiltDeg": 30.0,
+      "iconTiltDeg": 30.0,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 2480, "periodSeconds": 56.0, "phaseDeg": 70 },
+      "onClick": { "openLocation": "halo_surface", "seedSalt": 5106 }
+    },
+
+    {
+      "id": "bluewisp",
+      "framesDir": "textures/base/sprite/planet/bluewisp/",
+      "uiIcon": "base:planet/bluewisp/bluewisp-0",
+      "uiIconSize": [64, 64],
+      "fps": 5,
+      "scale": 1.55,
+      "spriteTiltDeg": 20.0,
+      "iconTiltDeg": 20.0,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 3150, "periodSeconds": 78.0, "phaseDeg": 150 },
+      "onClick": { "openLocation": "bluewisp_surface", "seedSalt": 5107 },
+      "decorations": [
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.24,
+          "frontAlpha": 0.28,
+          "order": -1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 700,
+            "radiusPx": 74,
+            "widthPx": 14,
+            "spritesDir": "textures/base/sprite/planet/bluewisp/",
+            "maxFrames": 8,
+            "scaleMin": 0.016,
+            "scaleMax": 0.040,
+            "spinDegPerSecMin": -5,
+            "spinDegPerSecMax": 5,
+            "orbitDegPerSec": 7,
+            "orbitPhaseDeg": 5,
+            "tiltDeg": 48,
+            "tiltDirDeg": 205,
+            "lensStrength": 0.0,
+            "seedSalt": 5107001
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.60,
+          "frontAlpha": 0.70,
+          "order": 0,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 2100,
+            "radiusPx": 92,
+            "widthPx": 18,
+            "spritesDir": "textures/base/sprite/planet/bluewisp/",
+            "maxFrames": 8,
+            "scaleMin": 0.020,
+            "scaleMax": 0.060,
+            "spinDegPerSecMin": -7,
+            "spinDegPerSecMax": 7,
+            "orbitDegPerSec": 9,
+            "orbitPhaseDeg": 18,
+            "tiltDeg": 48,
+            "tiltDirDeg": 205,
+            "lensStrength": 0.0,
+            "seedSalt": 5107002
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.12,
+          "frontAlpha": 0.16,
+          "order": 1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 320,
+            "radiusPx": 112,
+            "widthPx": 7,
+            "spritesDir": "textures/base/sprite/planet/bluewisp/",
+            "maxFrames": 8,
+            "scaleMin": 0.012,
+            "scaleMax": 0.028,
+            "spinDegPerSecMin": -3,
+            "spinDegPerSecMax": 3,
+            "orbitDegPerSec": 7,
+            "orbitPhaseDeg": 30,
+            "tiltDeg": 48,
+            "tiltDirDeg": 205,
+            "lensStrength": 0.0,
+            "seedSalt": 5107003
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.40,
+          "frontAlpha": 0.55,
+          "order": 2,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 1200,
+            "radiusPx": 128,
+            "widthPx": 14,
+            "spritesDir": "textures/base/sprite/planet/bluewisp/",
+            "maxFrames": 8,
+            "scaleMin": 0.016,
+            "scaleMax": 0.050,
+            "spinDegPerSecMin": -6,
+            "spinDegPerSecMax": 6,
+            "orbitDegPerSec": 10,
+            "orbitPhaseDeg": 46,
+            "tiltDeg": 48,
+            "tiltDirDeg": 205,
+            "lensStrength": 0.0,
+            "seedSalt": 5107004
+          }
+        }
+      ]
+    },
+    {
+      "id": "icebelt",
+      "framesDir": "textures/base/sprite/sun/transparent/",
+      "uiIcon": "base:asteroids/asteroid_gray/9",
+      "uiIconSize": [64, 64],
+      "fps": 0,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 0, "periodSeconds": 9999.0, "phaseDeg": 0 },
+      "cluster": {
+        "type": "asteroid_belt",
+        "wrap": false,
+        "densityPerMpx2": 200,
+        "radiusPx": 3720,
+        "widthPx": 400,
+        "spritesDir": "textures/base/sprite/asteroids/asteroid_gray/",
+        "maxFrames": 10,
+        "scaleMin": 0.75,
+        "scaleMax": 1.02,
+        "spinDegPerSecMin": 0,
+        "spinDegPerSecMax": 0,
+        "orbitDegPerSec": 1.05,
+        "orbitPhaseDeg": 18.0,
+        "seedSalt": 5199,
+        "beltDustColor": [0.57, 0.90, 0.75],
+        "beltDustAlphaMul": 1.0
+      }
+    },
+
+    {
+      "id": "duskspire",
+      "framesDir": "textures/base/sprite/planet/duskspire/",
+      "uiIcon": "base:planet/duskspire/duskspire-0",
+      "uiIconSize": [64, 64],
+      "fps": 4,
+      "scale": 1.45,
+      "spriteTiltDeg": 220.0,
+      "iconTiltDeg": 220.0,
+      "orbit": { "parent": "aurelia_anchor", "radiusPx": 4300, "periodSeconds": 98.0, "phaseDeg": 210 },
+      "onClick": { "openLocation": "duskspire_surface", "seedSalt": 5108 },
+      "decorations": [
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.018,
+          "frontAlpha": 0.034,
+          "order": -1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 560,
+            "radiusPx": 58,
+            "widthPx": 10,
+            "spritesDir": "textures/base/sprite/planet/halo/",
+            "maxFrames": 8,
+            "scaleMin": 0.014,
+            "scaleMax": 0.034,
+            "spinDegPerSecMin": -5,
+            "spinDegPerSecMax": 5,
+            "orbitDegPerSec": 8,
+            "orbitPhaseDeg": 0,
+            "tiltDeg": 62,
+            "tiltDirDeg": 220,
+            "lensStrength": 0.0,
+            "seedSalt": 5108001
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.046,
+          "frontAlpha": 0.088,
+          "order": 0,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 1900,
+            "radiusPx": 74,
+            "widthPx": 16,
+            "spritesDir": "textures/base/sprite/planet/halo/",
+            "maxFrames": 8,
+            "scaleMin": 0.020,
+            "scaleMax": 0.058,
+            "spinDegPerSecMin": -8,
+            "spinDegPerSecMax": 8,
+            "orbitDegPerSec": 10,
+            "orbitPhaseDeg": 14,
+            "tiltDeg": 62,
+            "tiltDirDeg": 220,
+            "lensStrength": 0.0,
+            "seedSalt": 5108002
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.010,
+          "frontAlpha": 0.020,
+          "order": 1,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 260,
+            "radiusPx": 92,
+            "widthPx": 6,
+            "spritesDir": "textures/base/sprite/planet/halo/",
+            "maxFrames": 8,
+            "scaleMin": 0.010,
+            "scaleMax": 0.026,
+            "spinDegPerSecMin": -3,
+            "spinDegPerSecMax": 3,
+            "orbitDegPerSec": 8,
+            "orbitPhaseDeg": 26,
+            "tiltDeg": 62,
+            "tiltDirDeg": 220,
+            "lensStrength": 0.0,
+            "seedSalt": 5108003
+          }
+        },
+        {
+          "wrap": true,
+          "renderBehind": true,
+          "behindAlpha": 0.028,
+          "frontAlpha": 0.065,
+          "order": 2,
+          "cluster": {
+            "type": "asteroid_belt",
+            "count": 1100,
+            "radiusPx": 106,
+            "widthPx": 12,
+            "spritesDir": "textures/base/sprite/planet/halo/",
+            "maxFrames": 8,
+            "scaleMin": 0.016,
+            "scaleMax": 0.048,
+            "spinDegPerSecMin": -7,
+            "spinDegPerSecMax": 7,
+            "orbitDegPerSec": 11,
+            "orbitPhaseDeg": 40,
+            "tiltDeg": 62,
+            "tiltDirDeg": 220,
+            "lensStrength": 0.0,
+            "seedSalt": 5108004
+          }
+        }
+      ]
+
+    }
+  ]
+}
